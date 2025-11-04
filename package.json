@@ -1,0 +1,14 @@
+{
+  "name": "portfolio-scanner",
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": {
+    "start": "bun run src/index.ts"
+  },
+  "dependencies": {
+    "@lucid-dreams/agent-kit": "latest",
+    "hono": "latest",
+    "zod": "latest",
+    "viem": "latest"
+  }
+}
