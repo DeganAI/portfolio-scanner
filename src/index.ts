@@ -1,4 +1,4 @@
-import { createAgentApp } from "@lucid-dreams/agent-kit";
+import { createAgentApp } from "@lucid-agents/agent-kit";
 import { Hono } from "hono";
 import { z } from "zod";
 import { createPublicClient, http, formatUnits } from "viem";

@@ -6,9 +6,9 @@
     "start": "bun run src/index.ts"
   },
   "dependencies": {
-    "@lucid-dreams/agent-kit": "latest",
+    "@lucid-agents/agent-kit": "^1.1.1",
     "hono": "latest",
-    "zod": "latest",
-    "viem": "latest"
+    "viem": "latest",
+    "zod": "latest"
   }
 }
